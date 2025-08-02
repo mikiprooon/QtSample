@@ -25,7 +25,7 @@ int main(int argc, char *argv[])
 
     TriangleWidget widget;
     widget.show();
-    std::cout << "kaji" << std::endl;
+    std::cout << "main" << std::endl;
 
     return app.exec();
 }
